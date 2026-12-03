@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>MAHYAR SOCIAL</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">M</div><div><b>MAHYAR SOCIAL</b><small>Business Command Center</small></div></div>
+      <div class="business-switch">
+        <label for="businessSelect">کسب‌وکار فعال</label>
+        <select id="businessSelect"></select>
+        <button class="btn btn-ghost full" id="addBusiness">＋ افزودن کسب‌وکار</button>
+      </div>
+      <nav id="nav">
+        <button class="nav-item active" data-view="dashboard">▦ <span>داشبورد</span></button>
+        <button class="nav-item" data-view="business">▣ <span>کسب‌وکارها</span></button>
+        <button class="nav-item" data-view="social">◎ <span>شبکه‌های اجتماعی</span></button>
+        <button class="nav-item" data-view="content">✎ <span>مدیریت محتوا</span></button>
+        <button class="nav-item" data-view="websites">⌘ <span>سایت‌ها</span></button>
+        <button class="nav-item" data-view="seo">⌕ <span>مدیریت سئو</span></button>
+        <button class="nav-item" data-view="ai">✧ <span>مرکز هوش مصنوعی</span></button>
+        <button class="nav-item" data-view="settings">⚙ <span>تنظیمات</span></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="dot"></span> نسخه شروع پروژه 1.0 <small>اتصال‌های واقعی نیازمند راه‌اندازی سرور و API هستند.</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">مرکز مدیریت یکپارچه</div><h1 id="pageTitle">داشبورد</h1></div><div class="top-actions"><span class="avatar">م</span><span>مدیر سیستم</span></div></header>
+      <section id="view-dashboard" class="view active">
+        <div class="welcome"><div><span class="eyebrow light">MAHYAR SOCIAL</span><h2>همه کانال‌ها، سایت‌ها و دستیارهای هوشمند در یک پنل</h2><p>مدیریت چند کسب‌وکار با تنظیمات مستقل و قابل توسعه</p></div><div class="welcome-symbol">✧</div></div>
+        <div class="stats-grid">
+          <article class="stat"><span>کسب‌وکارهای ثبت‌شده</span><b id="statBusinesses">1</b><small>قابل افزایش</small></article>
+          <article class="stat"><span>کانال‌های تعریف‌شده</span><b id="statChannels">5</b><small>اتصال API بسته به پلتفرم</small></article>
+          <article class="stat"><span>سایت‌های ثبت‌شده</span><b id="statSites">0</b><small>پایش از طریق سرور</small></article>
+          <article class="stat"><span>پیش‌نویس محتوا</span><b id="statPosts">0</b><small>ذخیره‌شده در این مرورگر</small></article>
+        </div>
+        <div class="section-head"><div><h3>دسترسی سریع</h3><p>بخش موردنظر را انتخاب کنید</p></div></div>
+        <div class="quick-grid">
+          <button class="quick-card" data-go="content"><i>✎</i><b>ساخت محتوا</b><span>پست، کپشن و اطلاعیه</span></button>
+          <button class="quick-card" data-go="websites"><i>⌘</i><b>افزودن سایت</b><span>اتصال سایت یا ساخت سایت</span></button>
+          <button class="quick-card" data-go="seo"><i>⌕</i><b>بررسی سئو</b><span>چک‌لیست و پایش سایت</span></button>
+          <button class="quick-card" data-go="ai"><i>✧</i><b>دستیار هوشمند</b><span>Claude و ChatGPT</span></button>
+        </div>
+        <div class="notice"><b>نکته راه‌اندازی:</b> اطلاعات نمایشی این نسخه در مرورگر ذخیره می‌شود. برای انتشار خودکار شبکه‌ها، پایش دائمی سایت، کاربران چندنفره و ذخیره‌سازی ابری باید سرور و مجوز API هر سرویس فعال شود.</div>
+      </section>
+
+      <section id="view-business" class="view">
+        <div class="section-head"><div><h3>مدیریت کسب‌وکارها</h3><p>اطلاعات و تنظیمات هر کسب‌وکار مستقل است.</p></div></div>
+        <div class="panel"><div class="form-grid"><label>نام کسب‌وکار<input id="bizName" placeholder="نام کسب‌وکار"></label><label>حوزه فعالیت<input id="bizCategory" placeholder="مثلاً مصالح ساختمانی"></label><label>وب‌سایت اصلی<input id="bizWebsite" placeholder="https://example.com"></label><label>شماره تماس<input id="bizPhone" placeholder="شماره تماس"></label></div><label>معرفی و قوانین تأییدشده کسب‌وکار<textarea id="bizInfo" rows="4" placeholder="محصولات، محدوده خدمات، شرایط فروش و مواردی که دستیار مجاز به اعلام آن است..."></textarea></label><button class="btn btn-primary" id="saveBusiness">ذخیره اطلاعات کسب‌وکار</button></div>
+      </section>
+
+      <section id="view-social" class="view">
+        <div class="section-head"><div><h3>شبکه‌های اجتماعی</h3><p>نوع محتوا و شیوه انتشار هر کانال را جداگانه تنظیم کنید.</p></div></div>
+        <div id="channelList" class="channel-grid"></div>
+        <div class="notice">وضعیت «تعریف‌شده» به معنی اتصال واقعی نیست. اتصال و انتشار نیازمند API رسمی، دسترسی حساب و بررسی محدودیت‌های هر پلتفرم است.</div>
+      </section>
+
+      <section id="view-content" class="view">
+        <div class="section-head"><div><h3>مدیریت محتوا</h3><p>محتوا را برای یک یا چند کانال آماده و به‌صورت پیش‌نویس نگهداری کنید.</p></div></div>
+        <div class="panel"><div class="form-grid"><label>عنوان محتوا<input id="postTitle" placeholder="عنوان پست"></label><label>نوع محتوا<select id="postType"><option>معرفی محصول</option><option>لیست قیمت</option><option>تبلیغات</option><option>اطلاعیه</option><option>مقاله سایت</option></select></label></div><label>متن محتوا<textarea id="postBody" rows="5" placeholder="متن محتوا..."></textarea></label><label>کانال‌های مقصد</label><div id="postChannels" class="check-row"></div><div class="form-actions"><button class="btn btn-primary" id="savePost">ذخیره پیش‌نویس</button><button class="btn btn-outline" id="aiDraft">کمک از هوش مصنوعی</button></div></div>
+        <div class="section-head"><h3>پیش‌نویس‌های ذخیره‌شده</h3></div><div id="postList" class="post-list"></div>
+      </section>
+
+      <section id="view-websites" class="view">
+        <div class="section-head"><div><h3>مدیریت سایت‌ها</h3><p>هر کسب‌وکار می‌تواند چند سایت با دامنه مستقل داشته باشد.</p></div></div>
+        <div class="two-col">
+          <div class="panel"><h4>اتصال سایت موجود</h4><label>نام سایت<input id="siteName" placeholder="وب‌سایت فروشگاه"></label><label>آدرس سایت<input id="siteUrl" placeholder="https://example.com"></label><label>نوع اتصال<select id="sitePlatform"><option>WordPress</option><option>سایت اختصاصی / API</option><option>فروشگاه‌ساز</option><option>سایر</option></select></label><button class="btn btn-primary" id="addSite">ثبت سایت</button></div>
+          <div class="panel"><h4>ساخت سایت جدید</h4><p class="muted">در نسخه توسعه‌یافته، سازنده سایت با قالب، صفحات، محصولات، وبلاگ، دامنه و انتشار مستقل اضافه می‌شود.</p><div class="feature-line">✓ دامنه مستقل برای هر کسب‌وکار</div><div class="feature-line">✓ صفحات و محتوای قابل ویرایش</div><div class="feature-line">✓ اتصال فروشگاه و فرم تماس</div><div class="feature-line">✓ سازگاری با اصول فنی سئو</div><span class="tag">در نقشه راه توسعه</span></div>
+        </div>
+        <div class="section-head"><h3>سایت‌های ثبت‌شده</h3></div><div id="siteList" class="site-list"></div>
+      </section>
+
+      <section id="view-seo" class="view">
+        <div class="section-head"><div><h3>SEO Autopilot</h3><p>پایش و بهینه‌سازی هوشمند با تأیید مدیر برای تغییرات حساس.</p></div><span class="tag">نظارت مدیر</span></div>
+        <div class="stats-grid"><article class="stat"><span>بررسی فنی</span><b>آماده اتصال</b><small>نیازمند URL و سرویس پایش</small></article><article class="stat"><span>تحلیل گوگل</span><b>نیازمند اتصال</b><small>Search Console / Analytics</small></article><article class="stat"><span>تولید محتوا</span><b>AI</b><small>با Claude یا ChatGPT</small></article><article class="stat"><span>اجرای تغییرات</span><b>با تأیید</b><small>برای جلوگیری از آسیب</small></article></div>
+        <div class="panel"><h4>چک‌لیست سئو</h4><div class="checklist"><div>□ اتصال Google Search Console</div><div>□ ثبت نقشه سایت XML و فایل robots.txt</div><div>□ بررسی سرعت و Core Web Vitals</div><div>□ بررسی عنوان، توضیحات و ساختار هدینگ صفحات</div><div>□ بررسی لینک‌های شکسته و صفحات 404</div><div>□ بررسی نسخه موبایل و داده‌های ساختاریافته</div><div>□ برنامه محتوایی و تحقیق کلمات کلیدی</div></div><p class="muted small">این صفحه فعلاً چک‌لیست و طراحی فرایند است؛ امتیاز، رتبه و آمار واقعی فقط پس از اتصال ابزارهای مربوط نمایش داده می‌شود. رتبه گوگل قابل تضمین نیست.</p></div>
+      </section>
+
+      <section id="view-ai" class="view">
+        <div class="section-head"><div><h3>AI CENTER</h3><p>مغز مستقل و چندمدلی؛ انتخاب مدل برای هر وظیفه.</p></div><span class="tag">Multi-model</span></div>
+        <div class="provider-grid">
+          <div class="provider-card"><div class="provider-logo claude">C</div><div><b>Claude</b><small>Anthropic</small></div><span class="tag">API</span></div>
+          <div class="provider-card"><div class="provider-logo openai">✳</div><div><b>ChatGPT</b><small>OpenAI</small></div><span class="tag">API</span></div>
+        </div>
+        <div class="panel"><h4>تنظیمات دستیار این کسب‌وکار</h4><div class="form-grid"><label>مدل پیش‌فرض<select id="aiProvider"><option value="openai">ChatGPT / OpenAI</option><option value="anthropic">Claude / Anthropic</option></select></label><label>حالت پاسخ‌گویی<select id="aiMode"><option>پیشنهاد پاسخ برای تأیید مدیر</option><option>پاسخ خودکار به سؤالات عمومی</option><option>فقط تحلیل و تولید محتوا</option></select></label><label>لحن دستیار<select id="aiTone"><option>حرفه‌ای و محترمانه</option><option>صمیمی و دوستانه</option><option>رسمی و اداری</option><option>فروش‌محور و متقاعدکننده</option></select></label><label>سطح اختیار<select id="aiAuthority"><option>محدود</option><option>متوسط</option><option>بالا با نظارت</option></select></label></div><label>دستورالعمل اختصاصی دستیار<textarea id="aiInstructions" rows="4" placeholder="چه کارهایی انجام دهد و چه اطلاعاتی را بدون منبع اعلام نکند؟"></textarea></label><button class="btn btn-primary" id="saveAI">ذخیره تنظیمات دستیار</button></div>
+        <div class="panel"><h4>آزمایش دستیار هوشمند</h4><label>درخواست آزمایشی<textarea id="aiPrompt" rows="3" placeholder="مثلاً برای معرفی خدمات این کسب‌وکار یک متن کوتاه بنویس..."></textarea></label><div class="form-actions"><button class="btn btn-primary" id="runAI">ارسال به مدل انتخاب‌شده</button><span id="aiStatus" class="muted small">برای آزمایش، سرور را اجرا و کلید API را در فایل .env وارد کنید.</span></div><pre id="aiResult" class="ai-result">پاسخ هوش مصنوعی اینجا نمایش داده می‌شود.</pre></div>
+        <div class="notice">کلیدهای API فقط باید در فایل .env روی سرور قرار بگیرند؛ هرگز آن‌ها را در کد مرورگر یا GitHub عمومی قرار ندهید. این نسخه هنوز ورود مدیر، محدودیت مصرف و حسابداری هزینه را پیاده‌سازی نکرده است.</div>
+      </section>
+
+      <section id="view-settings" class="view">
+        <div class="section-head"><div><h3>تنظیمات سیستم</h3><p>خروجی و بازیابی داده‌های این مرورگر.</p></div></div>
+        <div class="panel"><h4>پشتیبان‌گیری</h4><p class="muted">اطلاعات این نسخه در حافظه مرورگر ذخیره می‌شود؛ برای پشتیبان‌گیری ابری و همگام‌سازی چند دستگاه باید دیتابیس و احراز هویت سرور اضافه شود.</p><div class="form-actions"><button class="btn btn-primary" id="exportData">دریافت فایل پشتیبان JSON</button><label class="btn btn-outline file-btn">بازیابی پشتیبان<input type="file" id="importData" accept="application/json"></label></div></div>
+      </section>
+      <footer>MAHYAR SOCIAL · نسخه شروع توسعه · <span id="year"></span></footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
